@@ -4,3 +4,4 @@
 
 # tags
 - streamlined interface focused on real-time monitoring
+- Cloud SIEM
