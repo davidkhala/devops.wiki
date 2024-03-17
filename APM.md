@@ -8,7 +8,7 @@
 part of APM 
 - helps capture and analyze every event that your users make within your application or website.
 
-To help on the problem: the user experience could be impacted by various external factors
+Business value: the user experience could be impacted by various external factors, RUM identity them
 - network latency, slow ISPs
 - operational hiccups
 - trouble retrieving requested resources.
