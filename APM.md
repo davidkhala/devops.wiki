@@ -16,6 +16,8 @@ A small JavaScript code is injected into the website's header or footer. It capt
 
 Compared to Google Analytics focusing on user behavior, RUM is for app performance and UX
 
+Vendors: Datadog, Akamai mPulse, New Relic Browser, AppDynamics Browser, Dynatrace
+
 ## Synthetic monitoring (aka. real browser monitoring, RBM)
 assessing your website performance
 - By test your webpage workflows by simulating the page in various browsers from different locations
