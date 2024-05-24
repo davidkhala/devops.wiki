@@ -11,9 +11,14 @@ unified logging layer (log collector, processor, and aggregator )
 - de-facto standard log aggregator used for logging in Kubernetes
 
 # Fluent Bit
-Alternative to Fluentd
+is and is not alternative to Fluentd
 - shared creator: created by the folks at [Treasure Data](https://www.treasuredata.com/) in 2015.
 
-![compare with Fluentd](https://logz.io/wp-content/uploads/2018/06/compare-chart.png)
+![Compare with Fluentd](https://logz.io/wp-content/uploads/2018/06/compare-chart.png)
+
+![Use together with Fluentd](https://logz.io/wp-content/uploads/2018/06/flow-chart.png)
 # Logstash 
 L in ELK
+
+# Beats 
+lightweight alternative to LogStash
