@@ -12,6 +12,8 @@ unified logging layer (log collector, processor, and aggregator )
 
 # Fluent Bit
 Alternative to Fluentd
+- shared creator: created by the folks at [Treasure Data](https://www.treasuredata.com/) in 2015.
 
+![compare with Fluentd](https://logz.io/wp-content/uploads/2018/06/compare-chart.png)
 # Logstash 
 L in ELK
