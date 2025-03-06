@@ -1,3 +1,6 @@
+[6 Best Cloud Log Management Services in 2024](https://www.esecurityplanet.com/cloud/best-cloud-log-management-services/)
+
+
 # Log aggregator
 Alias: log forwarders, log shippers
 ## Loki
