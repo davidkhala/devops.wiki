@@ -1,4 +1,10 @@
-[6 Best Cloud Log Management Services in 2024](https://www.esecurityplanet.com/cloud/best-cloud-log-management-services/)
+# SaaS
+Always Free
+- New Relic
+- [Better Stack](https://betterstack.com/pricing)
+  - https://betterstack.com/community/comparisons/cloud-logging-tools/ 
+- [sematext](https://sematext.com/pricing)
+  - starts at $5
 
 
 # Log aggregator
