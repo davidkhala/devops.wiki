@@ -5,6 +5,7 @@ Always Free
   - https://betterstack.com/community/comparisons/cloud-logging-tools/ 
 - [sematext](https://sematext.com/pricing)
   - starts at $5
+- [LogDNA](https://www.mezmo.com/pricing)
 
 
 # Log aggregator
