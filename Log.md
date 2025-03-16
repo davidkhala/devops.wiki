@@ -1,11 +1,12 @@
 # SaaS
 Always Free
 - New Relic
+  - starts at $10
 - [Better Stack](https://betterstack.com/pricing)
   - https://betterstack.com/community/comparisons/cloud-logging-tools/ 
 - [sematext](https://sematext.com/pricing)
   - starts at $5
-- [LogDNA](https://www.mezmo.com/pricing)
+- [LogDNA](https://github.com/davidkhala/devops/wiki/Mezmo)
 
 
 # Log aggregator
