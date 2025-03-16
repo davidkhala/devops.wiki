@@ -3,7 +3,7 @@ aka. LogDNA
 
 
 # Connect
-[portal](https://app.mezmo.com/) -> **Settings**/**Organization**/**API Keys**
+[portal](https://app.mezmo.com/) -> **Settings** -> **Organization** -> **API Keys**
 
 
 
