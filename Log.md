@@ -26,7 +26,13 @@ unified logging layer (log collector, processor, and aggregator )
 is and is not alternative to Fluentd
 - shared creator: created by the folks at [Treasure Data](https://www.treasuredata.com/) in 2015.
 
-![Compare with Fluentd](https://logz.io/wp-content/uploads/2018/06/compare-chart.png)
+
+| Measures | Fluentd | Fluent Bit|
+| ---- | ---- |---- |
+| Memory | ~40MB | 450KB |
+| Dependencies | Built as a Ruby Gem, which depends on some of gems | None, unless special plugin required |
+| Plugins | > 650 | ~35 plugins |
+
 
 ![Use together with Fluentd](https://logz.io/wp-content/uploads/2018/06/flow-chart.png)
 ## Logstash 
