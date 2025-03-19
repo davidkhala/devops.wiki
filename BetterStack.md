@@ -1,0 +1,1 @@
+A startup in [SeriesA](https://pitchbook.com/profiles/company/489767-05)
