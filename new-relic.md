@@ -4,3 +4,4 @@
 
 # Log
 [portal](https://one.newrelic.com/logger)
+[API](https://docs.newrelic.com/docs/logs/log-api/introduction-log-api/)
