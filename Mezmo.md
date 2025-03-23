@@ -1,5 +1,6 @@
 
 aka. LogDNA
+- [Python SDK](https://github.com/logdna/python/blob/master/README.md)
 
 
 # Connect
