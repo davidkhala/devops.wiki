@@ -4,4 +4,4 @@ tags
 - automating business processes
 - digital workflows
 
-[portal](https://mynow.servicenow.com/)
+[MyNow: personal dashboard](https://mynow.servicenow.com/)
