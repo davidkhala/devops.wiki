@@ -1,6 +1,7 @@
 监控系统运行状态、网络服务和硬件资源的软件
 
-
+[open source](https://github.com/NagiosEnterprises/nagioscore)
+- license: GPL v2
 
 # scripting
 当你手写一个脚本交给 Nagios 运行时，Nagios 只看两样东西：
